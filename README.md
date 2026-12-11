@@ -22,4 +22,4 @@ Wizualizacja będzie stylizowanym muzeum 3D ze **zwiedzaniem point-and-click**: 
 
 Wybrany kierunek projektu; opis użytkownika, popytu i abonamentu pozostaje hipotezą. To projekt edukacyjny, więc nie planujemy testów rynkowych ani prawdziwego billing-u. W dokumentacji nie przedstawiamy założeń jako wyników badań.
 
-Dokumenty są przygotowane w kopii repozytorium i nie zostały wypushowane na GitHub. Można je później skopiować do nowego repozytorium aplikacji.
+Dokumenty są opublikowane w publicznym repozytorium projektu. Pierwotne repozytorium `architekt-biznesu-saas` nie zostało zmienione.
